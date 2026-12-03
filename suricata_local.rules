@@ -1,0 +1,5 @@
+# Custom Suricata NIDS Rules - Task 4
+alert icmp any any -> $HOME_NET any (msg:"NIDS-ALERT [Recon] High-rate ICMP echo sweep detected"; itype:8; threshold:type both, track by_src, count 15, seconds 10; classtype:attempted-recon; sid:1000001; rev:1;)
+alert tcp any any -> $HOME_NET 22 (msg:"NIDS-ALERT [BruteForce] Potential SSH brute-force activity"; flow:to_server,established; threshold:type both, track by_src, count 5, seconds 30; classtype:attempted-admin; sid:1000002; rev:1;)
+alert http any any -> $HOME_NET any (msg:"NIDS-ALERT [WebScan] Automated vulnerability scanner User-Agent"; content:"User-Agent|3a|"; nocase; pcre:"/^User-Agent\x3a[^\r\n]*(nikto|sqlmap|nmap|masscan|dirbuster|gobuster|wpscan)/mi"; classtype:web-application-attack; sid:1000003; rev:1;)
+alert http any any -> $HOME_NET any (msg:"NIDS-ALERT [Policy] Cleartext HTTP Authorization header detected"; content:"Authorization|3a 20|Basic"; nocase; classtype:policy-violation; sid:1000004; rev:1;)

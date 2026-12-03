@@ -1,0 +1,22 @@
+2026-12-03 23:59:49,949 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-03 23:59:51,950 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-03 23:59:53,952 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-03 23:59:55,954 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-03 23:59:57,955 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-03 23:59:59,956 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-04 00:00:01,959 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-04 00:00:04,032 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-04 00:00:06,033 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-04 00:00:08,033 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-04 00:00:10,034 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-04 00:00:12,035 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-04 00:00:14,036 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-04 00:00:16,037 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-04 00:00:18,038 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-04 00:00:20,039 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-04 00:00:22,040 [WARNING] Waiting for log file to appear: \var\log\suricata\eve.json
+2026-12-04 00:00:22,407 [INFO] NIDS Responder stopped cleanly.
+2026-12-04 00:07:34,393 [INFO] Suricata rules written to C:\Users\alima\OneDrive\Documentos\project\suricata_local.rules
+2026-12-04 00:07:34,393 [WARNING] ALERT | SID=1000003 | Sev=2 | 10.0.0.24 -> 192.168.1.10 | NIDS-ALERT [WebScan] Automated vulnerability scanner User-Agent
+2026-12-04 00:07:34,520 [INFO] RESPONSE | IP=10.0.0.24 | SIMULATED -> netsh advfirewall firewall add rule name=NIDS_BLOCK_10.0.0.24 dir=in action=block remoteip=10.0.0.24
+2026-12-04 00:07:34,522 [INFO] Dashboard generated at C:\Users\alima\OneDrive\Documentos\project\nids_dashboard.html

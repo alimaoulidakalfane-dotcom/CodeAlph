@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# VS Code & IDE files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Generated runtime logs, telemetry & reports
+*.log
+sample_eve.json
+eve.json
+nids_dashboard.html
+
+# OS generated files
+Thumbs.db
+.DS_Store
